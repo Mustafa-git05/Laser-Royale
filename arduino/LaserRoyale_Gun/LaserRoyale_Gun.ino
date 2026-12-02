@@ -46,7 +46,7 @@
 // =====================================================================
 // SETTINGS
 // =====================================================================
-const uint8_t PLAYER_ID = 2;           // 1 on gun 1, 2 on gun 2
+const uint8_t PLAYER_ID = 1;           // 1 on gun 1, 2 on gun 2
 const uint8_t MAX_PLAYERS = 2;         // number of players in the game
 
 const int DEFAULT_HEALTH = 10;         // the PC can change it with <S,n>

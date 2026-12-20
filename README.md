@@ -1,4 +1,4 @@
-<h1 align="center">🔫 Laser Royale</h1>
+<h1 align="center"> Laser Royale</h1>
 
 <p align="center">
   <b>A two-player wireless laser tag game.</b><br>
@@ -83,7 +83,6 @@ Because they are totals, a lost ZigBee message fixes itself with the next one, a
 **PC side:** XBee Explorer USB with the coordinator XBee.
 
 <p align="center"><img src="docs/images/xbee_explorer_pc.jpg" width="260" alt="XBee Explorer plugged into the PC"></p>
-
 ## 🎮 Game feedback
 
 | Event | LEDs | Sound | Vibration |

@@ -79,7 +79,6 @@ Because they are totals, a lost ZigBee message fixes itself with the next one, a
 **PC side:** XBee Explorer USB with the coordinator XBee.
 
 <p align="center"><img src="docs/images/xbee_explorer_pc.jpg" width="260" alt="XBee Explorer plugged into the PC"></p>
-
 ## 🎮 Game feedback
 
 | Event | LEDs | Sound | Vibration |

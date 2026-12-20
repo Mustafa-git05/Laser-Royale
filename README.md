@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/images/laser_royale_battle.svg" width="100%" alt="Animation: two players trade IR shots, player 1 reloads and wins, while every event is sent over ZigBee to the live scoreboard">
+</p>
+
+<p align="center">
   <img src="docs/images/player_with_blaster.jpg" width="300" alt="Player wearing the vest with the chest receiver, holding the blaster">
   &nbsp;
   <img src="docs/images/gui_winner.png" width="480" alt="Java scoreboard announcing the winner">
